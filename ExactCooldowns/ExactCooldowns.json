@@ -1,0 +1,20 @@
+{
+  "Author": "obi",
+  "Name": "Exact Cooldowns",
+  "InternalName": "ExactCooldowns",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Modifies the text on hotbars to display decimals.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "ui",
+    "hotbar",
+    "cooldown"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Adds decimal places to native hotbar cooldowns.",
+  "AcceptsFeedback": true
+}
